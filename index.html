@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Strand">
+<title>Strand</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="bar">
+    <h1>Strand</h1>
+    <button id="refresh" class="quiet" aria-label="Refresh stories"><span id="status">Loading</span></button>
+  </div>
+  <div id="modes" role="group" aria-label="Choose a feed">
+    <button data-mode="mix">Mix</button><button data-mode="bio">Biotech</button><button data-mode="fashion">Fashion</button><button data-mode="studio">Studio</button>
+  </div>
+</header>
+<main id="view"></main>
+<nav id="tabs" aria-label="Main">
+  <button data-tab="feed">Feed</button><button data-tab="saved">Saved</button><button data-tab="taste">Taste</button>
+</nav>
+<div id="story" role="dialog" aria-modal="true" aria-label="Story" tabindex="-1" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
